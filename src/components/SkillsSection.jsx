@@ -3,19 +3,19 @@ import { Code2, Cloud, Server, Terminal, Braces, Layers } from "lucide-react";
 export const SkillsSection = () => {
     const skillCategories = [
         {
+            title: "DevOps & Cloud",
+            icon: <Cloud className="h-6 w-6" />,
+            skills: ["GitHub","Git","Linux","Docker","Kubernetes","CI/CD Pipelines","Cloud Technologies(AWS)","Observability(Grafana,Prometheus)"]
+        },
+        {
             title: "Frontend Development",
             icon: <Layers className="h-6 w-6" />,
-            skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS","HTML5","CSS3" ,"Javascript" ,"Redux"]
+            skills: ["React.js", "TypeScript", "Tailwind CSS","HTML5","CSS3" ,"Javascript" ]
         },
         {
             title: "Backend Development",
             icon: <Server className="h-6 w-6" />,
             skills: ["Node.js", "Express.js","MongoDB","MySQL"]
-        },
-        {
-            title: "DevOps & Cloud",
-            icon: <Cloud className="h-6 w-6" />,
-            skills: ["GitHub","Git","Vercel","Netlify"]
         },
         {
             title: "Coding Languages",
@@ -30,7 +30,7 @@ export const SkillsSection = () => {
         {
             title: "Others",
             icon: <Braces className="h-6 w-6" />,
-            skills: ["Machine Learning","Data Analysis"]
+            skills: ["Playwright Automation Testing","Machine Learning","Data Analysis"]
         }
     ];
 
