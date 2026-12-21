@@ -11,18 +11,26 @@ export const AboutSection = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                     <div className="space-y-6">
-                        <h3 className="text-2xl text-primary font-semibold">Passionate Web Developer & Competitive Programmer | Co-Lead @GFG VIIT</h3>
+                        <h3 className="text-2xl text-primary font-semibold">Always Learning. Always Building.</h3>
                         <p className="text-muted-foreground text-left">
                             {" "}
-                            Hi, I'm Geethanjali Rambarika, a Computer Science Engineering student at Vignan's Institute of Information Technology. I'm deeply passionate about programming and love the thrill of tackling complex problems with logical thinking and creativity.
+                            Hi, I'm Geethanjali Rambarika, a Computer Science Engineering graduate with a strong interest in software engineering, DevOps and cloud technologies.
                         </p>
                         <p className="text-muted-foreground text-left">
                             {" "}
-                           As the Co-Lead of the GeeksforGeeks Student Chapter at VIIT, I help organize events and foster a strong tech community, which has boosted my leadership and teamwork skills alongside my technical growth.
+                            Currently, I'm working as a DevOps Engineer at Imaginnovate, where I'm developing my expertise in software delivery, automation and modern development practices.
                         </p>
                         <p className="text-muted-foreground text-left"> 
                             {" "}
-                            Constantly curious and driven to learn, I'm always looking for new ways to turn ideas into reality through code. Whether it's exploring new tools or building projects, I enjoy growing a little every day and becoming better at what I do. I'm excited about the future and the opportunities to keep learning and creating.
+                            My journey started with a passion for programming, problem-solving and building web applications. Over time, that curiosity expanded into DevOps, where I enjoy understanding how applications are developed, deployed and maintained efficiently.    
+                        </p>
+                        <p className="text-muted-foreground text-left"> 
+                            {" "}
+                            Beyond my professional work, I have actively contributed to the tech community as the Co-Lead of the GeeksforGeeks Student Chapter at VIIT, organizing technical events and helping fellow students strengthen their programming skills.
+                        </p>
+                        <p className="text-muted-foreground text-left"> 
+                            {" "}
+                            I'm always eager to learn, experiment with new technologies and take on challenges that help me grow as an engineer.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
                             <a href="#contact" className="cosmic-button">

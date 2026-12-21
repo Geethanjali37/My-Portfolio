@@ -26,9 +26,8 @@ export const Footer = () => {
             <div className="container mx-auto max-w-5xl">
                 <div className="flex flex-col items-center justify-center space-y-4">
                     <div className="flex items-center gap-2 text-muted-foreground">
-                        <span>Crafted with</span>
+                        <span>Crafted with curiosity, creativity and clean code.</span>
                         <Heart className="h-4 w-4 text-red-500 fill-current" />
-                        <span>and a passion for clean code</span>
                     </div>
                     
                     <div className="flex gap-6">

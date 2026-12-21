@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin, Phone, Clock } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Clock } from "lucide-react";
 
 export const ContactSection = () => {
     const contactLinks = [
@@ -29,11 +29,6 @@ export const ContactSection = () => {
             value: "Visakhapatnam, India"
         },
         {
-            icon: <Phone className="h-6 w-6 text-primary" />,
-            label: "Phone",
-            value: "+91 63008 69616"
-        },
-        {
             icon: <Clock className="h-6 w-6 text-primary" />,
             label: "Quick Response",
             value: "Within 24 hours"
@@ -52,8 +47,7 @@ export const ContactSection = () => {
                     Contact Me
                 </h2>
                 <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-                    I'm always open to new opportunities and collaborations. Feel free to reach out!
-                </p>
+                    I'm always excited to connect with fellow developers, engineers and technology enthusiasts. Whether it's discussing innovative ideas, exploring opportunities or collaborating on interesting projects, feel free to reach out! </p>
                 <div className="flex flex-col sm:flex-row gap-6 mb-8 justify-center items-center">
                     {contactInfo.map((info, idx) => (
                         <div key={idx} className="flex items-center gap-3 bg-card rounded-lg border border-border px-4 py-3 w-full sm:w-auto glow-card-hover cursor-pointer">

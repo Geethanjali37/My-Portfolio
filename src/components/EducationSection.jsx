@@ -4,9 +4,9 @@ export const EducationSection = () => {
     const education = [
         {
             degree: "Bachelor of Technology in Computer Science and Engineering",
-            institution: "Vignan's Institute of InformationTechnology",
+            institution: "Vignan's Institute of Information Technology",
             duration: "2022 - 2026",
-            gpa: "9.1"
+            gpa: "9.09"
         }
     ];
 

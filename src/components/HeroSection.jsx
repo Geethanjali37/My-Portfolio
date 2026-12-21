@@ -10,7 +10,7 @@ export const HeroSection = () => {
     const [showGreeting, setShowGreeting] = useState(true);
     
     const greetings = ["Hi, I'm", "Welcome to my portfolio", "Have a Nice Day"];
-    const roles = ["Full Stack Developer", "Competitive Programmer"];
+    const roles = ["DevOps Engineer"];
 
     // Typing effect for roles
     const typeRole = (text, onComplete) => {
@@ -94,7 +94,7 @@ export const HeroSection = () => {
                         </h2>
 
                         <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-4 mt-6">
-                            I'm a Computer Science student passionate about building creative tech solutions and exploring new ideas.
+                        I'm currently working as a DevOps Engineer at Imaginnovate. I'm passionate about programming, technology and continuously learning new things while growing as an engineer.
                         </p>
 
                         <div className="pt-8 opacity-0 animate-fade-in-delay-5">

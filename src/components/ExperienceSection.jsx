@@ -12,6 +12,16 @@ const GlowyStar = ({ className = "" }) => (
 export const ExperienceSection = () => {
     const experiences = [
         {
+            title: "DevOps Engineer",
+            company: "Imaginnovate TechSolutions",
+            duration: "May 2026 - Present",
+            responsibilities: [
+                "Contributing to DevOps engineering and software delivery practices.",
+                "Working with Grafana for monitoring and observability.",
+                "Exploring metrics, monitoring dashboards and system health to support reliable application operations."
+            ]
+        },
+        {
             title: "ML Intern",
             company: "SAP, AICTE, INDIA",
             duration: "JANUARY 2025",
@@ -22,7 +32,7 @@ export const ExperienceSection = () => {
         {
             title: "Co Lead",
             company: "GeeksForGeeks Student Chapter VIIT",
-            duration: "March 2025 - Present",
+            duration: "2025 - 2026",
             responsibilities: [
                 "Organized weekly coding workshops and tech talks",
                 "Mentored peers in web development and coding practices",
